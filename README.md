@@ -1,10 +1,10 @@
 # Interview Questions MCP Server
 
-> 📥 **Free by email, no checkout:** [AI Engineer Interview Cheat Sheet (12 questions with model answers, 4-page PDF)](https://valenx.org/bonus?m=aie-cheatsheet&utm_source=github&utm_medium=readme&utm_campaign=vxbox1126&utm_content=interview-questions-mcp). Instant download, one confirm email, unsubscribe anytime.
+> 📥 **Free ($0):** [AI Engineer Interview Cheat Sheet (12 questions with model answers, 4-page PDF)](https://sirjohnnymai.gumroad.com/l/ai-engineer-interview-cheat-sheet-free?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=interview-questions-mcp). Leave the price at $0 and enter your email; the PDF is ready right away. You may get a few follow-up emails and can unsubscribe any time.
 
 > Maintained version: [ai-interview-questions-mcp](https://github.com/Johnnnmai/ai-interview-questions-mcp) (install this one).
 
-**Free:** [Check your interview answer](https://johnnnmai.github.io/ai-engineer-interview-questions/answer-check/?utm_source=github&utm_medium=readme&utm_campaign=interview-questions-mcp)  |  **Weekly drills:** [Interview Pass, $19/mo](https://valenx.org/pass?utm_source=github&utm_medium=readme&utm_campaign=interview-questions-mcp&utm_content=interview-questions-mcp_L5)
+**Free:** [Check your interview answer](https://johnnnmai.github.io/ai-engineer-interview-questions/answer-check/?utm_source=github&utm_medium=readme&utm_campaign=interview-questions-mcp)  |  **Full kit:** [AI Engineer Interview Kit](https://sirjohnnymai.gumroad.com/l/ai-engineer-interview-kit-2026?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=interview-questions-mcp), $19.99
 
 An MCP server that gives your AI assistant access to curated AI Engineer interview questions with scoring rubrics. Practice directly in Claude Desktop, Cursor, or any MCP-compatible client.
 
